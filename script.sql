@@ -7,3 +7,6 @@ CREATE TABLE treinarecife_db.tb_alunos (
     email VARCHAR (255) NOT NULL,
     data_nascimento DATE 
 );
+
+INSERT INTO treinarecife_db.tb_alunos
+VALUES (1, "Letícia", "Borba", "leticiaborba537@gmail.com", NULL);
